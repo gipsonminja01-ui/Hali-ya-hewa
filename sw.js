@@ -1,6 +1,6 @@
 // RAINWATCH service worker: app inaweza kufunguka hata bila mtandao
-const CACHE = 'rainwatch-v1';
-const SHELL = ['/', '/index.html', '/style.css', '/script.js', '/stats.js', '/pwa.js', '/manifest.webmanifest',
+const CACHE = 'rainwatch-v2';
+const SHELL = ['/', '/index.html', '/style.css', '/i18n.js', '/script.js', '/stats.js', '/pwa.js', '/manifest.webmanifest',
   '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png',
   'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css', 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'];
 
