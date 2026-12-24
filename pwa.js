@@ -27,10 +27,9 @@
   }
   function setHelp() {
     help.hidden = false; btn.hidden = true;
-    help.innerHTML = isIOS
-      ? '📱 <b>iPhone/iPad (Safari):</b> bonyeza kitufe cha <b>Share</b> (⬆️) chini ya skrini, kisha chagua <b>“Add to Home Screen”</b> na ubonyeze <b>Add</b>.'
-      : '📱 <b>Android (Chrome):</b> bonyeza menyu <b>⋮</b> juu kulia, kisha <b>“Install app”</b> au <b>“Add to Home screen”</b>.<br>💻 <b>Kompyuta (Chrome/Edge):</b> bonyeza alama ya <b>install</b> (⊕) kwenye sehemu ya anwani (address bar).';
+    help.innerHTML = RW.t(isIOS ? 'helpIOS' : 'helpOther');
   }
+  window.addEventListener('rw:lang', () => { if (!help.hidden) setHelp(); });
   btn.addEventListener('click', install);
   headerBtn.addEventListener('click', install);
   close.addEventListener('click', () => { panel.hidden = true; localStorage.setItem('rw-install-hide', '1'); });
